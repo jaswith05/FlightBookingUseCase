@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="BlazeDemo Suite">
+    
+    <listeners>
+        <listener class-name="tests.Listeners"/>
+    </listeners>
+
+    <test name="End to End Flight Booking Test">
+        <classes>
+            <class name="tests.FlightBookingTest"/>
+        </classes>
+    </test>
+</suite>
